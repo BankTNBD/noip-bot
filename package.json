@@ -1,0 +1,19 @@
+{
+  "name": "noip-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "renew.js",
+  "scripts": {
+    "start": "node renew.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
